@@ -1,0 +1,18 @@
+Summary,Issue Type,Priority,Labels,Description
+"Filter flight search results by price and departure time",Story,Medium,flight-booking,"As a traveller searching for flights, I want to narrow the results by maximum price and departure time window, so that I can quickly find a flight that fits my budget and schedule.
+
+Background: Searching currently returns every flight on a route for the chosen date. Results can only be sorted (Cheapest / Fastest / Earliest); there is no way to exclude flights that are too expensive or leave at the wrong time.
+
+Acceptance Criteria:
+* Filter panel: after a search, the results page shows a Max price input (per person, USD) and a Departure time selector: Any time, Morning (05:00-11:59), Afternoon (12:00-17:59), Evening (18:00-23:59).
+* Backend: GET /api/flights accepts optional query params maxPrice (number) and departWindow (morning | afternoon | evening). When omitted, behaviour and response shape are unchanged.
+* Filtering rules: only flights with price <= maxPrice and a departure time inside the selected window are returned; filters combine with AND.
+* Validation: non-numeric or negative maxPrice, or an unknown departWindow, returns 400 with { ""error"": ""<message>"" }.
+* Instant feedback: changing a filter updates results without a page reload and preserves the current sort order.
+* Result count and empty state: header shows ""N flights found""; if none match, show ""No flights match your filters"" with a Clear filters button that restores all results.
+* Filters stay applied when switching date via the date strip.
+* Filters reset when the user changes origin or destination and searches again.
+* No regressions to booking, cancelling, seat availability or My trips.
+* Automated backend tests cover each filter, combined filters and invalid values.
+
+Out of scope: filtering by airline, stops or arrival time; saving filters per user; round-trip or multi-city search."
