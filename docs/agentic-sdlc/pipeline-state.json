@@ -1,0 +1,118 @@
+{
+    "schemaVersion":  "1.0",
+    "storyKey":  "FB-1",
+    "started":  "2026-12-03T13:56:14",
+    "lastUpdated":  "2026-12-03T14:15:20",
+    "stages":  {
+                   "1":  {
+                             "name":  "Requirements",
+                             "status":  "complete",
+                             "artifact":  "docs/agentic-sdlc/artifacts/requirements.md",
+                             "startedAt":  "2026-12-03T13:56:14",
+                             "completedAt":  "2026-12-03T13:57:43",
+                             "retryCount":  0,
+                             "maxRetries":  2
+                         },
+                   "2":  {
+                             "name":  "Architecture",
+                             "status":  "complete",
+                             "artifact":  "docs/agentic-sdlc/artifacts/architecture.md",
+                             "startedAt":  "2026-12-03T13:57:43",
+                             "completedAt":  "2026-12-03T13:58:56",
+                             "retryCount":  0,
+                             "maxRetries":  2
+                         },
+                   "3":  {
+                             "name":  "Design Review",
+                             "status":  "complete",
+                             "artifact":  "docs/agentic-sdlc/artifacts/design-review.md",
+                             "startedAt":  "2026-12-03T13:58:56",
+                             "completedAt":  "2026-12-03T14:00:47",
+                             "retryCount":  0,
+                             "maxRetries":  2
+                         },
+                   "4":  {
+                             "name":  "Implementation Plan",
+                             "status":  "complete",
+                             "artifact":  "docs/agentic-sdlc/artifacts/impl-plan.md",
+                             "startedAt":  "2026-12-03T14:02:27",
+                             "completedAt":  "2026-12-03T14:03:07",
+                             "retryCount":  0,
+                             "maxRetries":  2
+                         },
+                   "5":  {
+                             "name":  "Implementation",
+                             "status":  "complete",
+                             "artifact":  "docs/agentic-sdlc/artifacts/implementation-log.md",
+                             "startedAt":  "2026-12-03T14:04:06",
+                             "completedAt":  "2026-12-03T14:08:44",
+                             "retryCount":  0,
+                             "maxRetries":  3
+                         },
+                   "6":  {
+                             "name":  "Code Review",
+                             "status":  "complete",
+                             "artifact":  "docs/agentic-sdlc/artifacts/review-findings.md",
+                             "startedAt":  "2026-12-03T14:09:53",
+                             "completedAt":  "2026-12-03T14:11:07",
+                             "retryCount":  0,
+                             "maxRetries":  2
+                         },
+                   "7":  {
+                             "name":  "Verify",
+                             "status":  "complete",
+                             "artifact":  "docs/agentic-sdlc/artifacts/verification-report.md",
+                             "startedAt":  "2026-12-03T14:12:16",
+                             "completedAt":  "2026-12-03T14:13:56",
+                             "retryCount":  0,
+                             "maxRetries":  2
+                         },
+                   "8":  {
+                             "name":  "PR",
+                             "status":  "blocked",
+                             "artifact":  "docs/agentic-sdlc/artifacts/pr-description.md",
+                             "startedAt":  "2026-12-03T14:14:31",
+                             "completedAt":  null,
+                             "retryCount":  0,
+                             "maxRetries":  2
+                         }
+               },
+    "gates":  {
+                  "2":  {
+                            "name":  "Requirements completeness",
+                            "decision":  "pass",
+                            "notes":  "All 8 requirement sections present; FRs testable; open questions answered with defaults",
+                            "evaluatedAt":  "2026-12-03T13:58:56"
+                        },
+                  "3":  {
+                            "name":  "Design review Go/No-Go",
+                            "decision":  "pass",
+                            "notes":  "Go - 0 High, 3 Medium findings resolved in architecture.md",
+                            "evaluatedAt":  "2026-12-03T14:00:47"
+                        },
+                  "5":  {
+                            "name":  "Test coverage",
+                            "decision":  "pass",
+                            "notes":  "8/8 tests pass; test file exists with 6 new tests; 17/17 manual UI checks pass",
+                            "evaluatedAt":  "2026-12-03T14:08:44"
+                        },
+                  "6":  {
+                            "name":  "Code review Go/No-Go",
+                            "decision":  "pass",
+                            "notes":  "Go - 0 Blocker/High; Medium test gap fixed (10/10 tests); repo-hygiene risk carried to Stage 8",
+                            "evaluatedAt":  "2026-12-03T14:11:07"
+                        },
+                  "7":  {
+                            "name":  "Verification Go/No-Go",
+                            "decision":  "pass",
+                            "notes":  "All verifications passed: 6/6 docs, 10/10 tests, 24/24 API checks; manual UI sign-off pending",
+                            "evaluatedAt":  "2026-12-03T14:13:56"
+                        },
+                  "8":  {
+                            "name":  "PR readiness",
+                            "decision":  null,
+                            "notes":  "pr-description.md and CHANGELOG.md written; PR NOT created - awaiting user decision on push target/branch/baseline",
+                            "evaluatedAt":  "2026-12-03T14:15:20"
+                        }
+              }
+}
