@@ -1,0 +1,46 @@
+{
+  "storyKey": "FB-1",
+  "startedAt": "2026-12-15T07:48:07Z",
+  "stages": {
+    "requirements": {
+      "status": "completed",
+      "completedAt": "2026-12-15T07:59:07.632Z",
+      "artifact": "requirements.md"
+    },
+    "architecture": {
+      "status": "completed",
+      "completedAt": "2026-12-15T08:01:42.769Z",
+      "artifact": "architecture.md"
+    },
+    "design-review": {
+      "status": "completed",
+      "completedAt": "2026-12-15T12:30:00.000Z",
+      "artifact": "design-review.md"
+    },
+    "impl-plan": {
+      "status": "completed",
+      "completedAt": "2026-12-15T12:45:00.000Z",
+      "artifact": "impl-plan.md"
+    },
+    "implementation": {
+      "status": "completed",
+      "completedAt": "2026-12-15T12:52:00.000Z",
+      "artifact": "implementation-log.md"
+    },
+    "review": {
+      "status": "completed",
+      "completedAt": "2026-12-15T13:00:00.000Z",
+      "artifact": "review-findings.md"
+    },
+    "verify": {
+      "status": "completed",
+      "completedAt": "2026-12-15T08:33:26.657Z",
+      "artifact": "verification-report.md"
+    },
+    "pr": {
+      "status": "completed",
+      "completedAt": "2026-12-15T08:41:32.301Z",
+      "artifact": "pr-description.md"
+    }
+  }
+}
